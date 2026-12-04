@@ -169,6 +169,11 @@ df_2f = df_scaled[['Annual_Income', 'Spending_Score']]
 
 ## 🤖 Part 3: K-Means Clustering
 
+<img width="1200" height="500" alt="download" src="https://github.com/user-attachments/assets/59c51965-d071-480b-bf02-8f756143699f" />
+
+
+---
+
 
 ### 8. Elbow method.
 
@@ -226,6 +231,11 @@ df.groupby('KMeans_Cluster')[['Age', 'Annual_Income', 'Spending_Score']].mean()
 
 ## 🌳 Part 4: Agglomerative Hierarchical Clustering
 
+<img width="1200" height="500" alt="download" src="https://github.com/user-attachments/assets/95f7b1c2-604f-40fd-9f61-6aae7d6c15bb" />
+
+
+---
+
 
 ### 12. Dendrogram with Ward linkage.
 
@@ -257,6 +267,10 @@ df['Hier_Cluster'] = hier_model.fit_predict(df_2f)
 ---
 
 ## 🧮 Part 5: DBSCAN Clustering
+
+
+
+---
 
 ### 15. 4-NN distance plot to estimate eps.
 
