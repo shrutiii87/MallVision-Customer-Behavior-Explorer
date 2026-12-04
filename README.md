@@ -74,6 +74,9 @@ The task is to explore and clean the data, encode and scale the features, build 
 
 ## 🧪 Part 1: Data Loading & Exploratory Data Analysis
 
+<img width="1200" height="500" alt="download" src="https://github.com/user-attachments/assets/91d0b064-95a2-48e4-9ecf-bfc5dc6a4a3e" />
+
+---
 
 ### 1. Load the data and inspect head, info, describe and shape.
 
