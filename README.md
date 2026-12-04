@@ -19,7 +19,9 @@ This project is built on unsupervised clustering in machine learning. It covers 
 
 <p><strong>Clustering</strong> — group customers into segments with similar income and spending behaviour (no target column).</p>
 
-<p>The task is to explore and clean the data, encode and scale the features, build K-Means, Hierarchical and DBSCAN models, choose their parameters, compare them using silhouette score, cluster count and noise points, profile each segment, and recommend a marketing action and an algorithm for deployment.</p>
+<p>The task is to explore and clean the data, encode and scale the features, build K-Means, Hierarchical and DBSCAN models, choose their parameters </p> 
+
+<p> compare them using silhouette score, cluster count and noise points, profile each segment, and recommend a marketing action and an algorithm for deployment.</p>
 </td>
 <td width="40%" align="center" valign="middle">
 <img width="1184" height="1634" alt="fixed_no_cut_text" src="https://github.com/user-attachments/assets/fb89655a-db42-40be-8af7-6a5b8b3cbf9a" />
