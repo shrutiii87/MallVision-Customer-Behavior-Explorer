@@ -37,16 +37,16 @@ The task is to explore and clean the data, encode and scale the features, build 
 
 <div>
 <img src="https://img.shields.io/badge/Python-172B4D?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-F28C28?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-E8A04A?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-D97726?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-C66A13?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-A85D24?style=for-the-badge&logo=scipy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-B87535?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-8C603D?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/K--Means-F28C28?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hierarchical-172B4D?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/DBSCAN-29466C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-244A73?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-315C87?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-3B6F9C?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-477FA8?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-568DB5?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-315C87?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-244A73?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/K--Means-172B4D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hierarchical-315C87?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBSCAN-477FA8?style=for-the-badge&logoColor=white"/>
 </div>
 
 ---
@@ -54,7 +54,7 @@ The task is to explore and clean the data, encode and scale the features, build 
 ## 🎬 Project Demo
 
 <a href="https://drive.google.com/file/d/1wjJbPCsCKkx1DvVgVPra_X10lBQl_AaA/view?usp=sharing">
-<img src="https://img.shields.io/badge/WATCH%20VIDEO-F28C28?style=for-the-badge&logo=googledrive&logoColor=white"/>
+<img src="https://img.shields.io/badge/WATCH%20VIDEO-244A73?style=for-the-badge&logo=googledrive&logoColor=white"/>
 </a>
 
 
