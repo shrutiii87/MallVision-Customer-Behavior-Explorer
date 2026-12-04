@@ -139,6 +139,11 @@ sns.heatmap(df.corr(), annot=True, cmap='coolwarm', fmt='.2f')
 
 ## 🔧 Part 2: Feature Scaling & Feature Selection
 
+<img width="1200" height="500" alt="download" src="https://github.com/user-attachments/assets/9c76dffa-fcd8-4569-a05a-11e00ca83542" />
+
+
+---
+
 ### 6. Scale the numeric features.
 
 ```python
