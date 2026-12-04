@@ -268,6 +268,7 @@ df['Hier_Cluster'] = hier_model.fit_predict(df_2f)
 
 ## 🧮 Part 5: DBSCAN Clustering
 
+<img width="1200" height="500" alt="download" src="https://github.com/user-attachments/assets/500d2373-6765-4dad-a45c-61ab271639a1" />
 
 
 ---
@@ -318,6 +319,10 @@ df['DBSCAN_Cluster'] = dbscan.fit_predict(df_2f)
 
 ## 📊 Part 6: Algorithm Comparison & Business Insights
 
+<img width="1200" height="500" alt="download" src="https://github.com/user-attachments/assets/9a945b63-376c-4271-899d-59af89fa0870" />
+
+
+---
 
 ### 18. Three-panel comparison.
 
