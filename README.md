@@ -8,23 +8,13 @@ This project is built on unsupervised clustering in machine learning. It covers 
 
 ## 📄 Problem Statement
 
-<table>
-<tr>
-<td width="50%" valign="top">
 A shopping mall holds data on 200 customers (gender, age, annual income and spending score) but treats them all alike, so promotions are not matched to how different customers actually spend.
 
 **Clustering — group customers into segments with similar income and spending behaviour (no target column)**
 
 The task is to explore and clean the data, encode and scale the features, build K-Means, Hierarchical and DBSCAN models, choose their parameters, compare them using silhouette score, cluster count and noise points, profile each segment, and recommend a marketing action and an algorithm for deployment.
 
-</td>
-<td width="50%" valign="top">
 
-<img width="1400" height="1650" alt="Project workflow" src="Visuals/workflow.png" />
-
-</td>
-</tr>
-</table>
 
 ---
 
