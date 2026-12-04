@@ -80,7 +80,6 @@ The task is to explore and clean the data, encode and scale the features, build 
 
 ## 🧪 Part 1: Data Loading & Exploratory Data Analysis
 
-<img width="1600" height="560" alt="Part 1" src="Visuals/banner_eda.png" />
 
 ### 1. Load the data and inspect head, info, describe and shape.
 
@@ -143,8 +142,6 @@ sns.heatmap(df.corr(), annot=True, cmap='coolwarm', fmt='.2f')
 
 ## 🔧 Part 2: Feature Scaling & Feature Selection
 
-<img width="1600" height="600" alt="Part 2" src="Visuals/banner_scaling.png" />
-
 ### 6. Scale the numeric features.
 
 ```python
@@ -170,7 +167,6 @@ df_2f = df_scaled[['Annual_Income', 'Spending_Score']]
 
 ## 🤖 Part 3: K-Means Clustering
 
-<img width="1600" height="600" alt="Part 3" src="Visuals/banner_kmeans.png" />
 
 ### 8. Elbow method.
 
@@ -203,7 +199,6 @@ kmeans = KMeans(n_clusters=5, random_state=42, n_init=10)
 df['KMeans_Cluster'] = kmeans.fit_predict(df_2f)
 ```
 
-<img width="800" alt="K-Means clusters" src="Visuals/kmeans_clusters.png" />
 
 🎯 Insight: Five groups are visible — one in the centre and one towards each corner of the income vs spending plot.
 
@@ -229,7 +224,6 @@ df.groupby('KMeans_Cluster')[['Age', 'Annual_Income', 'Spending_Score']].mean()
 
 ## 🌳 Part 4: Agglomerative Hierarchical Clustering
 
-<img width="1600" height="600" alt="Part 4" src="Visuals/banner_hierarchical.png" />
 
 ### 12. Dendrogram with Ward linkage.
 
@@ -238,7 +232,6 @@ Z = linkage(df_2f, method='ward')
 dendrogram(Z)
 ```
 
-<img width="1000" alt="Dendrogram" src="Visuals/dendrogram.png" />
 
 🎯 Insight: Ward linkage merges the groups that add the least within-cluster variance. The tree shows how individual customers combine into larger segments.
 
@@ -262,8 +255,6 @@ df['Hier_Cluster'] = hier_model.fit_predict(df_2f)
 ---
 
 ## 🧮 Part 5: DBSCAN Clustering
-
-<img width="1600" height="600" alt="Part 5" src="Visuals/banner_dbscan.png" />
 
 ### 15. 4-NN distance plot to estimate eps.
 
@@ -304,7 +295,6 @@ dbscan = DBSCAN(eps=0.3, min_samples=4)
 df['DBSCAN_Cluster'] = dbscan.fit_predict(df_2f)
 ```
 
-<img width="800" alt="DBSCAN clusters" src="Visuals/dbscan_clusters.png" />
 
 🎯 Insight: This setting gives 8 clusters and 23 noise points (11.5%). It was preferred over eps = 0.2, which scores higher but leaves 73 customers unassigned.
 
@@ -312,11 +302,9 @@ df['DBSCAN_Cluster'] = dbscan.fit_predict(df_2f)
 
 ## 📊 Part 6: Algorithm Comparison & Business Insights
 
-<img width="1600" height="600" alt="Part 6" src="Visuals/banner_insights.png" />
 
 ### 18. Three-panel comparison.
 
-<img width="1600" alt="Algorithm comparison" src="Visuals/algorithm_comparison.png" />
 
 ---
 
@@ -381,8 +369,6 @@ pip install pandas numpy scikit-learn scipy matplotlib seaborn jinja2 jupyter
 # launch the notebook
 jupyter notebook "MallVision – Customer Behavior Explorer.ipynb"
 ```
-
-📥 Dataset: [Mall Customer Segmentation Data on Kaggle](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python)
 
 ---
 
