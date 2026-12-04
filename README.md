@@ -1,6 +1,6 @@
 # 🛍️ MallVision — Customer Behavior Explorer
 
----
+
 
 This project is built on unsupervised clustering in machine learning. It covers K-Means, Agglomerative Hierarchical Clustering and DBSCAN, compares how each algorithm groups mall customers by annual income and spending score, selects the number of clusters with the elbow method and silhouette score, and turns the resulting segments into marketing actions that help mall management decide whom to target and how.
 
